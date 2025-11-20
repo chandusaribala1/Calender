@@ -1,0 +1,17 @@
+import { Router } from "express";
+import {
+  getEvents,
+  createEvent,
+  updateEvent,
+  deleteEvent,
+  getEventById,
+} from "../controllers/eventsController.ts";
+
+const router = Router();
+router.get("/", getEvents);
+router.post("/", createEvent);
+router.get("/:id", getEventById);
+router.put("/:id", updateEvent);
+router.delete("/:id", deleteEvent);
+
+export default router;
